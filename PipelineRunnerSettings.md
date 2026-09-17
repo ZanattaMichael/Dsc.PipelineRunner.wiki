@@ -36,8 +36,8 @@ Every key is optional except the two version keys that `Test-DatumConfiguration`
 
 ```yaml
 PipelineRunnerSettings:
-  ConfigurationVersion: 0.2
-  PipelineRunnerVersion: 1.0.0
+  ConfigurationVersion: 0.5
+  PipelineRunnerVersion: 1.1.0
 ```
 
 `Test-DatumConfiguration` throws if the block is absent, if either value fails to cast to
@@ -175,8 +175,8 @@ resources:
 
 ```yaml
 PipelineRunnerSettings:
-  ConfigurationVersion: 0.2
-  PipelineRunnerVersion: 1.0.0
+  ConfigurationVersion: 0.5
+  PipelineRunnerVersion: 1.1.0
   DSCResourceVersion: 2.0
 ```
 
@@ -187,8 +187,8 @@ Everything else takes its default: `DscV2`, no execution scripts, `Reboot: Fail`
 
 ```yaml
 PipelineRunnerSettings:
-  ConfigurationVersion: 0.2
-  PipelineRunnerVersion: 1.0.0
+  ConfigurationVersion: 0.5
+  PipelineRunnerVersion: 1.1.0
   Engine: DscV3
   Target: WinRM
   Reboot: Ignore
@@ -201,8 +201,8 @@ remote resource restarts and waits anyway, and a local one continues without res
 
 ```yaml
 PipelineRunnerSettings:
-  ConfigurationVersion: 0.2
-  PipelineRunnerVersion: 1.0.0
+  ConfigurationVersion: 0.5
+  PipelineRunnerVersion: 1.1.0
   DSCResourceVersion: 2.0
   AllowExecutionScripts: true
 ```
