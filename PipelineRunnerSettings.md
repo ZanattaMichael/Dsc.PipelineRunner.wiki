@@ -9,8 +9,8 @@ does not carry the block, so settings cannot be varied per node today.
 
 ```yaml
 PipelineRunnerSettings:
-  ConfigurationVersion: 0.2
-  PipelineRunnerVersion: 1.0.0
+  ConfigurationVersion: 0.5
+  PipelineRunnerVersion: 1.1.0
   DSCResourceVersion: 2.0
   Engine: DscV3
   AllowExecutionScripts: true
