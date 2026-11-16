@@ -1,3 +1,4 @@
+![alt](https://github.com/ZanattaMichael/Dsc.PipelineRunner/blob/main/assets/header-dark.svg)
 # Home
 
 `Dsc.PipelineRunner` applies Desired State Configuration from a CI/CD pipeline. It compiles a
