@@ -11,7 +11,8 @@ Resolves and processes a Datum project configuration for a given node.
 
 The Resolve-DscDatumProject function processes the configuration for a specified node in a Datum project.
 It retrieves node groups, creates a configuration data hashtable, accesses properties, resolves resources, parameters,
-conditions, and variables, and finally converts the configuration to YAML format and saves it to an output file.
+conditions, and variables, expands composite resource instances (type: Composite/<Name>) into their member resources,
+and finally converts the configuration to YAML format and saves it to an output file.
 
 ## Parameters
 

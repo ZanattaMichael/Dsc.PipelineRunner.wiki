@@ -7,6 +7,7 @@
 - [Configuration Repository Layout](Configuration-Repository-Layout)
 - [PipelineRunnerSettings](PipelineRunnerSettings)
 - [Resource Properties](Resource-Properties)
+- [Composite Resources](Composite-Resources)
 - [Function Language](Function-Language)
 - [Execution Lifecycle](Execution-Lifecycle)
 - [Pipeline Rules](Pipeline-Rules)
