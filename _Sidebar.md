@@ -13,6 +13,7 @@
 - [Pipeline Rules](Pipeline-Rules)
 - [Engines](Engines)
 - [Remote Targets and Credentials](Remote-Targets-and-Credentials)
+- [Capability Policy (preview)](Capability-Policy)
 - [Reporting and Exit Codes](Reporting-and-Exit-Codes)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)

@@ -22,6 +22,7 @@ The function runs the script block in a separate thread.
 | `ConfigurationPath` | `String` | Yes | The path to the configuration directory containing the Datum definition file. This parameter is mandatory and must be a valid directory path. |
 | `AllowedRoot` | `String` | No | _Undocumented._ |
 | `SourceIsRemote` | `SwitchParameter` | No | _Undocumented._ |
+| `PolicyPath` | `String` | No | _Undocumented._ |
 
 ## Examples
 
