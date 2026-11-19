@@ -12,6 +12,7 @@
 - [Execution Lifecycle](Execution-Lifecycle)
 - [Pipeline Rules](Pipeline-Rules)
 - [Engines](Engines)
+- [DSC v3 performance](DSC-v3-Performance)
 - [Remote Targets and Credentials](Remote-Targets-and-Credentials)
 - [Capability Policy (preview)](Capability-Policy)
 - [Reporting and Exit Codes](Reporting-and-Exit-Codes)
