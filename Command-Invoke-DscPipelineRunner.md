@@ -35,8 +35,8 @@ Source/Connect/Engine action seams directly.
 | `ReportPath` | `String` | No | Specifies the directory to write the run report into. Optional; must be an existing directory. |
 | `FailOnError` | `SwitchParameter` | No | Set a non-zero process exit code when the run reports a failure, so a pipeline step fails loudly instead of silently succeeding. |
 | `KeepTemporaryDirectory` | `SwitchParameter` | No | Leave a cloned configuration directory on disk after the run instead of deleting it. A caller-supplied local configuration directory is never deleted, with or without this switch. |
-| `PolicyPath` | `String` | No | Preview. A capability policy file (see docs/capability-policy.md). Normally not needed: the file Policy.yml at the root of the configuration, beside Datum.yml, is used when it is there. |
-| `RequirePolicy` | `SwitchParameter` | No | Preview. Fail when there is no capability policy. |
+| `PolicyPath` | `String` | No | A capability policy file (see docs/capability-policy.md). Normally not needed: the file Policy.yml at the root of the configuration, beside Datum.yml, is used when it is there. |
+| `RequirePolicy` | `SwitchParameter` | No | Fail when there is no capability policy. |
 
 ## Examples
 

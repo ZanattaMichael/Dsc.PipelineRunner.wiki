@@ -7,6 +7,7 @@ command's comment-based help, so they always match the shipped code.
 
 - **[Build-DatumConfiguration](Command-Build-DatumConfiguration)** — Function to compile the Datum configuration.
 - **[ConvertTo-DscV3ConfigurationDocument](Command-ConvertTo-DscV3ConfigurationDocument)** — Converts compiled pipeline resources into a DSC v3 configuration document that `dsc.exe` can consume.
+- **[Get-DscCapabilityPolicyReport](Command-Get-DscCapabilityPolicyReport)** — Reports what a configuration's capability policy permits, and which layer each file and each resource declaration falls in, without compiling or running anything.
 - **[Invoke-DscPipelineRunner](Command-Invoke-DscPipelineRunner)** — Invokes the DSC Pipeline Runner against an Azure DevOps organization.
 - **[Invoke-DscRunner](Command-Invoke-DscRunner)** — Provider-agnostic entry point for the DSC pipeline runner.
 - **[Resolve-DscDatumProject](Command-Resolve-DscDatumProject)** — Resolves and processes a Datum project configuration for a given node.
